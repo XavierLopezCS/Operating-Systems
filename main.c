@@ -1,4 +1,4 @@
-// Assignment 1 - Process Creation Hierarchy 
+// Process Creation Hierarchy 
 
 #include <stdio.h>
 #include <stdlib.h>
